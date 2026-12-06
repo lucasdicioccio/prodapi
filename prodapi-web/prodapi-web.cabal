@@ -38,7 +38,7 @@ library
   default-extensions: OverloadedStrings DataKinds TypeApplications TypeOperators
   build-depends:
     base >= 4.7 && <5,
-    aeson >= 2.2.1 && < 2.3,
+    aeson >= 2.2.1 && < 2.4,
     containers >= 0.6.8 && < 0.7,
     bytestring >= 0.12.1 && < 0.13,
     text >= 2.1.1 && < 2.2,
